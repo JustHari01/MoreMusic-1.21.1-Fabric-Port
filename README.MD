@@ -10,6 +10,8 @@ Use Minecraft Java 1.21.1, Java 21, Fabric Loader 0.16.14 or newer, Fabric API a
 
 The release JAR builds successfully. An isolated Fabric client environment loaded the mixins and verified separate configured delays for menu, creative, End, game and underwater music, with credits and dragon delays unchanged. The automated probe exited successfully before opening a graphical window. Audio playback and visual settings layout remain unverified.
 
+The separate `qa` Gradle project contains the probe. After building the release JAR, run `./gradlew -p qa runClient -x downloadAssets`. The probe writes `MOREMUSIC_PROBE_PASS` and exits before opening a window. A custom JAR path can be supplied with `-PreleaseJar=...`.
+
 ## Attribution
 
 Original project by arthomnix, under the MIT License. The original icon and translations are retained. See [upstream source](https://github.com/arthomnix/moremusic) and `LICENSE`.
