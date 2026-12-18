@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.arthomnix.moremusic.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+  ],
+  "client": [
+    "MusicSoundMixin",
+    "MusicTypeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

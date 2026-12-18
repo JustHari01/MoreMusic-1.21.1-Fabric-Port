@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "moremusic",
+  "version": "${version}",
+  "name": "More Music (UNOFFICIAL)",
+  "description": "Make Minecraft's music play the whole time",
+  "authors": [
+    {
+      "name": "arthomnix",
+      "contact": {
+        "homepage": "https://github.com/arthomnix"
+      }
+    }
+  ],
+  "contact": {
+    "homepage": "https://github.com/JustHari01/MoreMusic-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/MoreMusic-1.21.1-Fabric-Port/issues",
+    "sources": "https://github.com/JustHari01/MoreMusic-1.21.1-Fabric-Port"
+  },
+  "license": "MIT",
+  "icon": "assets/moremusic/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.arthomnix.moremusic.MoreMusic"],
+    "preLaunch": ["dev.arthomnix.moremusic.MoreMusicPreLaunchEntryPoint"],
+    "modmenu": ["dev.arthomnix.moremusic.config.MoreMusicModMenuIntegration"]
+  },
+  "mixins": [
+    "moremusic.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.14",
+    "fabric-api": "*",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "cloth-config": ">=15.0"
+  },
+  "suggests": {
+    "modmenu": ">=8.0.0"
+  }
+}
